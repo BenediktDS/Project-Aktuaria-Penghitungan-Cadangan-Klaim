@@ -65,6 +65,7 @@ Fokus awal proyek berada pada portofolio **`Allstate Ins Co Grp`** (`GRCODE` 86)
 
 Proyek ini mengikuti alur kerja aktuaria terstruktur yang selaras dengan praktik *reserving* asuransi umum sekaligus dipetakan ke **Fase 1–9**.
 
+```text
                  HISTORICAL CLAIMS DATA
                           │
                           ▼
@@ -102,60 +103,7 @@ Proyek ini mengikuti alur kerja aktuaria terstruktur yang selaras dengan praktik
                           │
                           ▼
  Business Interpretation & Actuarial Report
-
-
-### Workflow Stages
-
-| Stage | Phase Mapping | Purpose |
-|-------|---------------|---------|
-| **Project Definition** | Fase 1 | Menentukan masalah, tujuan, ruang lingkup, dan metode (`docs/project_brief.md`). |
-| **Data Acquisition** | Fase 2 | Mengumpulkan dan memverifikasi dataset mentah (`data/workers_compensation.csv`). |
-| **Data Audit & Validation** | Fase 3 | Memeriksa dimensi, *missing values*, duplikasi, distribusi, dan anomali (`docs/data_audit_report.md`, `docs/data_dictionary.md`). |
-| **Data Cleaning & Preparation** | Fase 4 | Merapikan format, menangani anomali/nilai negatif, dan menyiapkan dataset analisis. |
-| **Exploratory Data Analysis (EDA)** | Fase 5 | Menganalisis distribusi, tren, *reporting delay*, dan *severity* (`visualizations/`). |
-| **Actuarial Modelling** | Fase 6 | Menyusun *triangle*, memilih *development factors*, lalu menjalankan *Chain Ladder*, *Mack Chain Ladder + inflation adjustment*, *BF*, dan *Cape Cod*. |
-| **Model Validation** | Fase 7 | Membandingkan metode, menganalisis residual/ketidakpastian, dan melakukan *sensitivity analysis*. |
-| **Interpretation & Reporting** | Fase 8 | Menjelaskan perbedaan hasil, implikasi cadangan, dan keterbatasan model (`reports/`). |
-| **Publication & Presentation** | Fase 9 | Merapikan repo, dokumentasi, visualisasi utama, dan *pitch deck* untuk rekruter/praktisi. |
-
-## Actuarial Methods
-
-### Deterministic Reserving
-
-- Chain Ladder Method
-- Bornhuetter–Ferguson (BF) Method *(Fase 6+)*
-- Cape Cod Method *(Fase 6+)*
-
-### Stochastic & Adjusted Reserving
-
-- Mack Chain Ladder Method
-- Inflation Adjustment / Sensitivity Framework
-
-## Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Chainladder (Python Library)
-- Jupyter Notebook
-
-## Repository Structure
-
-```text
-Project-Aktuaria-Penghitungan-Cadangan-Klaim/
-│
-├── data/
-├── docs/
-├── notebooks/
-├── src/
-├── outputs/
-├── reports/
-├── visualizations/
-├── pitch_deck/
-├── LICENSE
-├── README.md
-└── requirements.txt
+```
 
 ### Workflow Stages
 
@@ -209,7 +157,9 @@ Project-Aktuaria-Penghitungan-Cadangan-Klaim/
 ├── LICENSE
 ├── README.md
 └── requirements.txt
+```
 
+> **Catatan GitHub:** Folder kosong tidak dilacak Git; direktori di atas dibuat bertahap seiring *commit* file pada tiap fase (saat ini `data/workers_compensation.csv` dan dokumentasi di `docs/` sudah tersedia).
 
 ## Key Analytical Outputs
 
