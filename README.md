@@ -65,7 +65,6 @@ Fokus awal proyek berada pada portofolio **`Allstate Ins Co Grp`** (`GRCODE` 86)
 
 Proyek ini mengikuti alur kerja aktuaria terstruktur yang selaras dengan praktik *reserving* asuransi umum sekaligus dipetakan ke **Fase 1–9**.
 
-```text
                  HISTORICAL CLAIMS DATA
                           │
                           ▼
@@ -210,9 +209,7 @@ Project-Aktuaria-Penghitungan-Cadangan-Klaim/
 ├── LICENSE
 ├── README.md
 └── requirements.txt
-```
 
-> **Catatan GitHub:** Folder kosong tidak dilacak Git; direktori di atas dibuat bertahap seiring *commit* file pada tiap fase (saat ini `data/workers_compensation.csv` dan dokumentasi di `docs/` sudah tersedia).
 
 ## Key Analytical Outputs
 
