@@ -159,8 +159,6 @@ Project-Aktuaria-Penghitungan-Cadangan-Klaim/
 └── requirements.txt
 ```
 
-> **Catatan GitHub:** Folder kosong tidak dilacak Git; direktori di atas dibuat bertahap seiring *commit* file pada tiap fase (saat ini `data/workers_compensation.csv` dan dokumentasi di `docs/` sudah tersedia).
-
 ## Key Analytical Outputs
 
 Analisis pada proyek ini dirancang menghasilkan luaran utama berikut:
@@ -284,4 +282,4 @@ Proyek ini memadukan fondasi *reserving* aktuaria, penyesuaian inflasi, perbandi
 
 🌐 **GitHub:** https://github.com/BenediktDS
 
-💼 **LinkedIn:** *[Tambahkan tautan LinkedIn]*
+💼 **LinkedIn:** *[www.linkedin.com/in/benediktds]*
